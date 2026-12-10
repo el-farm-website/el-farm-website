@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EL FARM is an integrated livestock and agricultural enterprise being developed in Morogoro, Tanzania. Growing Agriculture. Building the Future.">
+  <meta name="theme-color" content="#254b35">
+  <meta name="author" content="EL FARM">
+  <meta name="contact" content="eliudmusa0056@gmail.com">
+  <title>EL FARM | Growing Agriculture. Building the Future.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#254b35;--deep:#183526;--leaf:#6c8d4e;--gold:#c79a52;--cream:#f6f3e9;--sand:#e9e1cf;--ink:#26352b;--muted:#68756a;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+    .topbar{background:var(--deep);color:#e9e8d9;font-size:.82rem;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(246,243,233,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(37,75,53,.12)}
+    nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;color:var(--forest)}
+    .brand-mark{width:43px;height:43px;border-radius:50% 50% 45% 45%;background:var(--forest);display:grid;place-items:center;color:#f4e8ca;font-family:Georgia,serif;font-size:1.25rem;font-weight:bold}
+    .brand-name{font-family:"Playfair Display",serif;font-weight:800;font-size:1.38rem;letter-spacing:.08em;line-height:1}.brand-sub{display:block;font:500 .59rem "DM Sans",sans-serif;letter-spacing:.16em;margin-top:5px;color:var(--muted)}
+    .navlinks{display:flex;align-items:center;gap:26px;font-size:.9rem;font-weight:600}.navlinks a:hover{color:var(--leaf)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--forest);color:white;padding:12px 20px;border-radius:4px;font-weight:700;transition:.2s}.nav-cta:hover,.btn:hover{background:var(--deep);transform:translateY(-1px)}
+    .menu-btn{display:none;background:none;border:0;color:var(--forest);font-size:1.7rem}
+    .hero{min-height:620px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(16,38,25,.88),rgba(16,38,25,.58) 52%,rgba(16,38,25,.12)),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85") center/cover}
+    .hero-content{padding:90px 0;max-width:720px}.eyebrow{color:#e4c58b;text-transform:uppercase;letter-spacing:.2em;font-size:.76rem;font-weight:700}.hero h1{font:800 clamp(2.8rem,6vw,5.3rem)/1.08 "Playfair Display",serif;margin:18px 0}.hero p{font-size:1.12rem;max-width:590px;color:#f1f0e7}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn.gold{background:var(--gold);color:#1f3025}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.7)}.btn.outline:hover{background:white;color:var(--forest)}
+    .hero-note{margin-top:36px;font-size:.82rem;color:#e6e7d9;max-width:520px;border-left:2px solid var(--gold);padding-left:14px}
+    section{padding:88px 0}.section-kicker{color:var(--leaf);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem}.section-title{font:700 clamp(2rem,4vw,3.25rem)/1.15 "Playfair Display",serif;color:var(--forest);margin:12px 0 18px}.section-intro{max-width:690px;color:var(--muted);font-size:1.02rem}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center}.about-photo{min-height:470px;border-radius:8px;background:url("https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1200&q=85") center/cover;position:relative}.photo-tag{position:absolute;bottom:22px;left:22px;background:var(--cream);padding:17px 20px;border-left:4px solid var(--gold);font-weight:700;color:var(--forest)}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.value{border-top:2px solid var(--gold);padding-top:13px}.value strong{display:block;color:var(--forest);font-family:"Playfair Display",serif;font-size:1.12rem}.value span{font-size:.88rem;color:var(--muted)}
+    .operations{background:#eae8dc}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}.card{background:var(--cream);border-radius:7px;overflow:hidden;box-shadow:0 8px 28px rgba(25,48,32,.06)}.card-img{height:210px;background-size:cover;background-position:center}.card-body{padding:23px}.card h3{font:700 1.35rem "Playfair Display",serif;color:var(--forest);margin:0 0 9px}.card p{color:var(--muted);font-size:.92rem;margin:0}.card-label{display:inline-block;margin-top:16px;color:#8b682f;text-transform:uppercase;letter-spacing:.12em;font-size:.68rem;font-weight:700}
+    .approach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:36px}.approach{padding:23px 20px;background:#fff;border:1px solid #e8e3d5;border-radius:6px}.approach .number{font:700 2rem "Playfair Display",serif;color:var(--gold)}.approach h3{color:var(--forest);font-size:1rem;margin:8px 0}.approach p{font-size:.87rem;color:var(--muted);margin:0}
+    .vision{background:var(--forest);color:#f5f0df;text-align:center}.vision .section-kicker{color:#dfbd7e}.vision .section-title{color:#fff}.vision p{max-width:760px;margin:0 auto;color:#d9e0d5}.vision-quote{font:italic 1.5rem "Playfair Display",serif;color:#e6c88e;margin-top:28px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.contact-panel{background:var(--sand);padding:30px;border-radius:7px}.contact-panel h3{font:700 1.45rem "Playfair Display",serif;color:var(--forest);margin-top:0}.contact-row{padding:12px 0;border-bottom:1px solid rgba(37,75,53,.15)}.contact-row:last-child{border:0}.contact-row small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;font-weight:700}.contact-row strong{color:var(--forest)}
+    footer{background:var(--deep);color:#d9e1d6;padding:32px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font:700 1.2rem "Playfair Display",serif;letter-spacing:.1em;color:#f3e9d3}.footer-small{font-size:.78rem;color:#b9c7ba}
+    @media(max-width:850px){.navlinks{gap:14px;font-size:.82rem}.about-grid{gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.approach-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.topbar .container{justify-content:center;text-align:center}.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px 5%;border-bottom:1px solid var(--sand);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}.hero{min-height:590px;background-position:58% center}.hero-content{padding:75px 0}.hero p{font-size:1rem}section{padding:66px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.about-photo{min-height:340px;order:2}.values{grid-template-columns:1fr;gap:14px}.cards{grid-template-columns:1fr}.card-img{height:230px}.approach-grid{grid-template-columns:1fr 1fr}.contact-panel{padding:23px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Morogoro, Tanzania</span><span>Integrated Livestock &amp; Agriculture</span></div></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home" aria-label="EL FARM home"><span class="brand-mark">EL</span><span><span class="brand-name">EL FARM</span><span class="brand-sub">AGRICULTURE &amp; LIVESTOCK</span></span></a>
+      <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#operations">Our Operations</a><a href="#approach">Our Approach</a><a href="#vision">Our Vision</a><a href="#contact">Contact</a></div>
+      <a class="nav-cta" href="#contact">Get in Touch</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container"><div class="hero-content">
+        <div class="eyebrow">Rooted in the land. Growing for tomorrow.</div>
+        <h1>Growing Agriculture.<br>Building the Future.</h1>
+        <p>EL FARM is an integrated agricultural enterprise being developed in Morogoro, Tanzania, with a vision for responsible livestock production, productive farmland and lasting rural value.</p>
+        <div class="hero-actions"><a class="btn gold" href="#about">Discover EL FARM</a><a class="btn outline" href="#operations">Explore Our Plans</a></div>
+        <div class="hero-note">A long-term commitment to practical farming, resource stewardship and sustainable agricultural growth.</div>
+      </div></div>
+    </section>
+
+    <section id="about"><div class="container about-grid">
+      <div><div class="section-kicker">Who we are</div><h2 class="section-title">A farm vision grounded in opportunity.</h2>
+        <p class="section-intro">EL FARM is being developed as a diversified livestock and agricultural enterprise in Morogoro, Tanzania. Its approach brings animal production and on-farm feed resources together, with a focus on building a resilient and commercially responsible farming operation.</p>
+        <p class="section-intro">The farm's development will be phased, allowing essential infrastructure, land preparation, water access and production systems to grow in a practical and financially disciplined way.</p>
+        <div class="values"><div class="value"><strong>Integrity</strong><span>Responsible decisions and honest business practices.</span></div><div class="value"><strong>Productivity</strong><span>Efficient use of land, labour and farm resources.</span></div><div class="value"><strong>Stewardship</strong><span>Care for animals, soil, water and the environment.</span></div></div>
+      </div>
+      <div class="about-photo"><div class="photo-tag">Rooted in Tanzania<br><span style="font-weight:400;font-size:.82rem">Growing with purpose</span></div></div>
+    </div></section>
+
+    <section class="operations" id="operations"><div class="container">
+      <div class="section-kicker">Our planned operations</div><h2 class="section-title">An integrated approach to farming.</h2>
+      <p class="section-intro">EL FARM's proposed first development phase brings together complementary livestock and forage activities. These are planned areas of operation and will be introduced as the farm's land, infrastructure and resources are secured.</p>
+      <div class="cards">
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1516467508483-a7212f26505b?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Dairy Cattle</h3><p>Planned dairy production supported by appropriate housing, herd care, feeding and reliable access to clean water.</p><span class="card-label">Planned livestock unit</span></div></article>
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Goats &amp; Sheep</h3><p>Small-ruminant production designed around sound breeding, animal health, pasture and managed feeding.</p><span class="card-label">Planned livestock unit</span></div></article>
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Indigenous Chickens</h3><p>A planned poultry unit focused on hardy indigenous birds and responsible flock management.</p><span class="card-label">Planned livestock unit</span></div></article>
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Fodder &amp; Forage</h3><p>Growing suitable forage crops to strengthen feed availability and support livestock performance.</p><span class="card-label">Planned crop activity</span></div></article>
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1592982537447-6f2a6a0e0e7c?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Silage Production</h3><p>Producing and storing quality silage for planned on-farm use, with potential sales as capacity develops.</p><span class="card-label">Planned value addition</span></div></article>
+        <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><h3>Farm Development</h3><p>Phased investment in land, water, farm structures, machinery and skilled people to build a strong foundation.</p><span class="card-label">Long-term development</span></div></article>
+      </div>
+    </div></section>
+
+    <section id="approach"><div class="container">
+      <div class="section-kicker">How we intend to grow</div><h2 class="section-title">Build carefully. Produce responsibly. Grow sustainably.</h2>
+      <p class="section-intro">The development strategy prioritises a sound foundation before expansion. Each stage will be guided by practical needs, available capital and the farm's operating capacity.</p>
+      <div class="approach-grid">
+        <div class="approach"><div class="number">01</div><h3>Establish the foundation</h3><p>Secure suitable land, assess water resources and plan essential farm infrastructure.</p></div>
+        <div class="approach"><div class="number">02</div><h3>Develop feed resources</h3><p>Prepare forage areas and establish a dependable livestock feeding system.</p></div>
+        <div class="approach"><div class="number">03</div><h3>Introduce livestock</h3><p>Develop animal units in manageable phases with attention to health and welfare.</p></div>
+        <div class="approach"><div class="number">04</div><h3>Strengthen the enterprise</h3><p>Improve production, market access and operational capacity before expanding.</p></div>
+      </div>
+    </div></section>
+
+    <section class="vision" id="vision"><div class="container">
+      <div class="section-kicker">Our vision</div><h2 class="section-title">A productive farm. A stronger agricultural future.</h2>
+      <p>EL FARM aims to become a well-managed, diversified agricultural enterprise that contributes to dependable food production, responsible livestock farming and the development of practical agricultural opportunities in Tanzania.</p>
+      <div class="vision-quote">“Growing with the land, investing in tomorrow.”</div>
+    </div></section>
+
+    <section id="contact"><div class="container contact-grid">
+      <div><div class="section-kicker">Start a conversation</div><h2 class="section-title">Connect with EL FARM.</h2><p class="section-intro">We welcome conversations with potential customers, agricultural professionals, suppliers and partners who share an interest in responsible farming and long-term agricultural development.</p><p class="section-intro">Reach us by email or WhatsApp for enquiries and partnership conversations.</p></div>
+      <div class="contact-panel"><h3>EL FARM</h3><div class="contact-row"><small>Location</small><strong>Morogoro, Tanzania</strong></div><div class="contact-row"><small>Business focus</small><strong>Livestock &amp; Integrated Agriculture</strong></div><div class="contact-row"><small>Development status</small><strong>Farm development phase</strong></div><div class="contact-row"><small>Email</small><strong><a href="mailto:eliudmusa0056@gmail.com">eliudmusa0056@gmail.com</a></strong></div><div class="contact-row"><small>Telephone / WhatsApp</small><strong><a href="https://wa.me/255614286061" target="_blank" rel="noopener">+255 614 286 061 · Chat on WhatsApp</a></strong></div></div>
+    </div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><div><div class="footer-brand">EL FARM</div><div class="footer-small">Growing Agriculture. Building the Future.</div></div><div class="footer-small">© <span id="year"></span> EL FARM · Morogoro, Tanzania</div></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
